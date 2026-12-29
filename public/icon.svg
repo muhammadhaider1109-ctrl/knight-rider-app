@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#191024" />
+      <stop offset="32%" stop-color="#3a1c3f" />
+      <stop offset="54%" stop-color="#8b3438" />
+      <stop offset="68%" stop-color="#e37939" />
+      <stop offset="76%" stop-color="#ffba5a" />
+      <stop offset="77%" stop-color="#120c14" />
+      <stop offset="100%" stop-color="#09070c" />
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="67%" r="36%">
+      <stop offset="0%" stop-color="#fff0c4" stop-opacity="0.95" />
+      <stop offset="28%" stop-color="#ff9b42" stop-opacity="0.72" />
+      <stop offset="62%" stop-color="#b83b36" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#191024" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="scannerGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff1a1a" stop-opacity="0" />
+      <stop offset="22%" stop-color="#ff2018" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#ff4824" stop-opacity="1" />
+      <stop offset="78%" stop-color="#ff2018" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#ff1a1a" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="roadReflect" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff7a33" stop-opacity="0.52" />
+      <stop offset="45%" stop-color="#8f2424" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#09070c" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" fill="url(#sky)" />
+  <rect width="512" height="512" fill="url(#sunGlow)" />
+
+  <!-- Low blazing sunset disc -->
+  <circle cx="256" cy="340" r="78" fill="#ffd98a" />
+  <rect x="0" y="346" width="512" height="166" fill="#0d0a11" />
+
+  <!-- Distant skyline silhouette -->
+  <path d="M0 348 V264 H28 V292 H52 V212 H88 V284 H114 V244 H146 V318 H182 V298 H206 V348
+           M306 348 V302 H334 V240 H364 V276 H386 V188 H426 V266 H452 V226 H484 V288 H512 V348 Z"
+        fill="#130d19" />
+
+  <!-- Wet road perspective & warm sun reflection -->
+  <polygon points="222,348 290,348 416,512 96,512" fill="#141118" />
+  <polygon points="236,348 276,348 332,512 180,512" fill="url(#roadReflect)" />
+
+  <!-- Stylized K.I.T.T. silhouette -->
+  <path d="M126 392 L152 350 L200 326 L312 326 L360 350 L386 392 L392 432 L366 446 L146 446 L120 432 Z"
+        fill="#0b0b10" stroke="#362c3f" stroke-width="2" />
+  <!-- Windshield sunset highlight -->
+  <path d="M168 352 L205 333 L307 333 L344 352 Z" fill="#23192b" />
+  <path d="M196 336 L252 336 L236 350 L182 350 Z" fill="#ff9d54" opacity="0.28" />
+
+  <!-- Iconic smoked scanner visor + sweeping red LED bar -->
+  <rect x="176" y="388" width="160" height="22" rx="4" fill="#1a090c" stroke="#421c20" stroke-width="1.5" />
+  <rect x="150" y="384" width="212" height="30" rx="15" fill="url(#scannerGlow)" opacity="0.65" />
+  <rect x="192" y="394" width="128" height="10" rx="5" fill="#ff1e16" />
+  <rect x="218" y="395" width="76" height="8" rx="4" fill="#ff7a3b" />
+  <rect x="238" y="396" width="36" height="6" rx="3" fill="#fff1d1" />
+
+  <!-- Lower amber turn signals -->
+  <rect x="140" y="421" width="30" height="7" rx="3" fill="#ff9e2c" opacity="0.92" />
+  <rect x="342" y="421" width="30" height="7" rx="3" fill="#ff9e2c" opacity="0.92" />
+
+  <!-- Ground red glow reflection -->
+  <ellipse cx="256" cy="458" rx="124" ry="18" fill="#ff2414" opacity="0.34" />
+</svg>

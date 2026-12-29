@@ -1,0 +1,6 @@
+{
+  "name": "Solstice City",
+  "description": "A realistic 3D open-world sunset city driving and action game built with Three.js.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
